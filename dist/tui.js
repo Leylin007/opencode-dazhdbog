@@ -5919,9 +5919,11 @@ var tui_default = definePlugin({
         rev: treeRev(),
         data: next
       });
+      rootToolCounts.set(projectRoot, new Map(Object.entries(next.tools)));
       writeUsage(projectRoot, next).catch(() => {
         return;
       });
+      bumpTree();
       bumpTree();
     };
     const openDesc = (title, body) => {

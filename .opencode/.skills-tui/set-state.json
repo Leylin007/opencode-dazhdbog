@@ -1,0 +1,124 @@
+{
+  "sets": {
+    "Документы и отчёты": {
+      "disabled": true,
+      "snapshot": {
+        "pptx": "allow",
+        "report": "allow"
+      }
+    },
+    "Медиа и YouTube": {
+      "disabled": true,
+      "snapshot": {
+        "yt-audit": "allow",
+        "yt-chapters": "allow",
+        "yt-comment": "allow",
+        "yt-edit": "allow",
+        "yt-package": "allow",
+        "yt-plan": "allow",
+        "yt-retention": "allow",
+        "yt-script": "allow",
+        "yt-seo": "allow",
+        "yt-shorts": "allow",
+        "yt-viral": "allow",
+        "shorts-pipeline": "allow",
+        "video": "allow",
+        "image": "allow"
+      }
+    },
+    "Replica (клоны)": {
+      "disabled": true,
+      "snapshot": {
+        "replica-architect": "allow",
+        "replica-backend": "allow",
+        "replica-brand": "allow",
+        "replica-build": "allow",
+        "replica-deploy": "allow",
+        "replica-design": "allow",
+        "replica-diff": "allow",
+        "replica-entrepreneur": "allow",
+        "replica-launch": "allow",
+        "replica-recon": "allow",
+        "replica-test": "allow"
+      }
+    },
+    "Фаундер и бизнес": {
+      "disabled": true,
+      "snapshot": {
+        "founder-board": "allow",
+        "founder-brand": "allow",
+        "founder-cfo": "allow",
+        "founder-competitors": "allow",
+        "founder-consumer": "allow",
+        "founder-launch": "allow",
+        "founder-marketing": "allow",
+        "founder-offer": "allow",
+        "founder-ops": "allow",
+        "founder-plan": "allow",
+        "founder-pricing": "allow",
+        "revops": "allow"
+      }
+    },
+    "Маркетинг": {
+      "disabled": true,
+      "snapshot": {
+        "co-marketing": "allow",
+        "community-marketing": "allow",
+        "competitors": "allow",
+        "content-strategy": "allow",
+        "events": "allow",
+        "free-tools": "allow",
+        "influencer-marketing": "allow",
+        "launch": "allow",
+        "lead-magnets": "allow",
+        "marketing-council": "allow",
+        "marketing-ideas": "allow",
+        "marketing-loops": "allow",
+        "marketing-plan": "allow",
+        "marketing-psychology": "allow",
+        "product-marketing": "allow",
+        "public-relations": "allow",
+        "referrals": "allow",
+        "social": "allow"
+      }
+    },
+    "SEO": {
+      "disabled": true,
+      "snapshot": {
+        "seo-audit": "allow",
+        "programmatic-seo": "allow",
+        "ai-seo": "allow",
+        "schema": "allow",
+        "aso": "allow",
+        "link-building": "allow",
+        "directory-submissions": "allow"
+      }
+    },
+    "Реклама и рост": {
+      "disabled": true,
+      "snapshot": {
+        "ad-creative": "allow",
+        "ads": "allow",
+        "churn-prevention": "allow",
+        "cold-email": "allow",
+        "emails": "allow",
+        "offers": "allow",
+        "pricing": "allow",
+        "sales-enablement": "allow",
+        "sms": "allow"
+      }
+    },
+    "Лендинг и конверсия": {
+      "disabled": true,
+      "snapshot": {
+        "cro": "allow",
+        "hallmark": "deny",
+        "site-architecture": "allow",
+        "signup": "allow",
+        "onboarding": "allow",
+        "paywalls": "allow",
+        "popups": "allow"
+      }
+    }
+  }
+}

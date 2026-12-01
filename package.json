@@ -1,6 +1,6 @@
 {
   "name": "opencode-dazhdbog",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "OpenCode TUI plugin: skills manager with sets, per-skill toggles and loaded-state sidebar",
   "type": "module",
   "license": "MIT",
