@@ -1835,7 +1835,7 @@ function SkillsManagerPanel(props) {
 
 
                       _$setProp(_el$183, "height", 1);
-                      _$setProp(_el$183, "onMouseUp", (event) => {
+                      _$setProp(_el$183, "onMouseDown", (event) => {
                         if (event.button !== 0)
                           return;
                         stop(event);
@@ -4821,50 +4821,38 @@ function escapeRegExp(text) {
 }
 function setMcpServerEnabled(path, server, enabled) {
   let text;
-  try {
-    text = readFileSync2(path, "utf8");
-  } catch {
-    return false;
-  }
+  try { text = readFileSync2(path, "utf8"); } catch { return false; }
   const esc = escapeRegExp(server);
   const open = new RegExp(`("${esc}"\\s*:\\s*\\{)`);
   const m = open.exec(text);
-  if (!m)
-    return false;
+  if (!m) return false;
   const start = m.index + m[0].length;
-  let depth = 1;
-  let end = start;
+  let depth = 1; let end = start;
   for (;end < text.length; end += 1) {
     const ch = text[end];
-    if (ch === "{")
-      depth += 1;
-    else if (ch === "}") {
-      depth -= 1;
-      if (depth === 0)
-        break;
-    }
+    if (ch === "{") depth += 1;
+    else if (ch === "}") { depth -= 1; if (depth === 0) break; }
   }
-  if (depth !== 0)
-    return false;
-  const block = text.slice(start, end);
+  if (depth !== 0) return false;
+  const inner = text.slice(start, end);
   const disabled = enabled ? "false" : "true";
-  const disabledRe = /("disabled"\s*:\s*)(true|false)/;
-  let nextBlock;
-  if (disabledRe.test(block)) {
-    nextBlock = block.replace(disabledRe, `$1${disabled}`);
-  } else {
-    const indentMatch = block.match(/^([ \t]*)/m);
-    const indent = indentMatch ? indentMatch[1] : "      ";
-    const cm = /([\r\n])([ \t]*)\}$/.exec(block);
-    if (!cm)
-      return false;
-    const before = block.slice(0, cm.index).replace(/[\s]+$/, "");
-    const comma = before.endsWith(",") ? "" : ",";
-    nextBlock = `${before}${comma}${cm[1]}${indent}"disabled": ${disabled}${cm[1]}${cm[2]}}`;
-  }
-  if (nextBlock === block)
-    return false;
-  writeFileSync2(path, text.slice(0, start) + nextBlock + text.slice(end), "utf8");
+  const closeMatch = inner.match(/\n([ \t]*)$/);
+  const closeIndent = closeMatch ? closeMatch[1] : "";
+  let cleaned = inner
+    .replace(/[ \t]*,?[ \t]*"enabled"\s*:\s*(?:true|false)/g, "")
+    .replace(/[ \t]*,?[ \t]*"disabled"\s*:\s*(?:true|false)/g, "");
+  cleaned = cleaned.replace(/,([\s]*)$/, "$1");
+  const trimmed = cleaned.trimEnd().replace(/,$/, "");
+  const comma = trimmed === "" || trimmed.endsWith(",") || trimmed.endsWith("{") ? "" : ",";
+  const indentMatch = cleaned.match(/\n([ \t]*)\S/);
+  const propIndent = indentMatch ? indentMatch[1] : "  ";
+  const newInner = `${trimmed}${comma}\n${propIndent}"disabled": ${disabled}\n${closeIndent}`;
+  const out = text.slice(0, start) + newInner + text.slice(end);
+  if (out === text) return false;
+  let d = 0; for (const ch of out) { if (ch === "{") d += 1; else if (ch === "}") d -= 1; }
+  if (d !== 0) return false;
+  try { writeFileSync2(path + ".bak", text, "utf8"); } catch {}
+  writeFileSync2(path, out, "utf8");
   return true;
 }
 function setMcpServerEnabledAll(server, enabled) {
@@ -7140,9 +7128,19 @@ var tui_default = definePlugin({
         }).unref();
       } catch {}
     };
+    const mcpToggleBusy = new Set;
     const togglePersistentServer = (server) => {
-      const next = server.status === "disabled";
-      const changed = setMcpServerEnabledAll(server.name, next);
+      if (mcpToggleBusy.has(server.name))
+        return;
+      mcpToggleBusy.add(server.name);
+      const currentlyDisabled = mcpServerDisabledInConfig(server.name) || server.status === "disabled";
+      const next = !currentlyDisabled;
+      let changed = 0;
+      try {
+        changed = setMcpServerEnabledAll(server.name, next);
+      } finally {
+        mcpToggleBusy.delete(server.name);
+      }
       bumpTree();
       spawnReload();
       ctx.ui.toast.show({
