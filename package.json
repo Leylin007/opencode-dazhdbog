@@ -1,18 +1,18 @@
 {
   "name": "opencode-dazhdbog",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "OpenCode TUI plugin: skills manager with sets, per-skill toggles and loaded-state sidebar",
   "type": "module",
   "license": "MIT",
-  "author": "aihaipeng",
+  "author": "Leylin007",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aihaipeng/opencode-skills-tui.git"
+    "url": "git+https://github.com/Leylin007/opencode-dazhdbog.git"
   },
   "bugs": {
-    "url": "https://github.com/aihaipeng/opencode-skills-tui/issues"
+    "url": "https://github.com/Leylin007/opencode-dazhdbog/issues"
   },
-  "homepage": "https://github.com/aihaipeng/opencode-skills-tui#readme",
+  "homepage": "https://github.com/Leylin007/opencode-dazhdbog#readme",
   "keywords": [
     "opencode",
     "opencode-plugin",
@@ -33,11 +33,11 @@
     "./tui": "./dist/tui.js"
   },
   "scripts": {
-    "build": "bun run typecheck && bun scripts/build.ts",
+    "build": "node -e \"console.log('dist is committed; nothing to build')\"",
     "test": "bun test --conditions=browser --preload @opentui/solid/preload",
     "test:package": "bun run build && bun scripts/test-package.ts",
     "typecheck": "tsc --noEmit",
-    "prepack": "bun run build"
+    "prepack": "npm run build"
   },
   "dependencies": {
     "jsonc-parser": "^3.3.1"
