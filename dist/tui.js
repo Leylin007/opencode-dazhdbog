@@ -4851,7 +4851,6 @@ function setMcpServerEnabled(path, server, enabled) {
   if (out === text) return false;
   let d = 0; for (const ch of out) { if (ch === "{") d += 1; else if (ch === "}") d -= 1; }
   if (d !== 0) return false;
-  try { writeFileSync2(path + ".bak", text, "utf8"); } catch {}
   writeFileSync2(path, out, "utf8");
   return true;
 }
