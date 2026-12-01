@@ -430,6 +430,9 @@ function SkillsManagerPanel(props) {
           var _el$3 = _$createElement("box"), _el$4 = _$createElement("text");
           _$insertNode(_el$3, _el$4);
           _$setProp(_el$3, "flexShrink", 0);
+
+
+          _$setProp(_el$3, "height", 1);
           _$setProp(_el$3, "onMouseUp", (event) => {
             if (event.button !== 0)
               return;
@@ -448,6 +451,9 @@ function SkillsManagerPanel(props) {
       }), _el$5);
       _$insertNode(_el$5, _el$6);
       _$setProp(_el$5, "flexShrink", 0);
+
+
+      _$setProp(_el$5, "height", 1);
       _$setProp(_el$5, "onMouseUp", (event) => {
         if (event.button !== 0 && event.button !== 1 && event.button !== 2)
           return;
@@ -524,6 +530,9 @@ function SkillsManagerPanel(props) {
       });
       _$insertNode(_el$13, _el$14);
       _$setProp(_el$13, "flexShrink", 0);
+
+
+      _$setProp(_el$13, "height", 1);
       _$setProp(_el$13, "onMouseUp", (event) => {
         if (event.button !== 0)
           return;
@@ -654,6 +663,9 @@ function SkillsManagerPanel(props) {
     _$insert(_el$29, () => `(${props.presets().length})`);
     _$insertNode(_el$30, _el$31);
     _$setProp(_el$30, "flexShrink", 0);
+
+
+    _$setProp(_el$30, "height", 1);
     _$setProp(_el$30, "onMouseUp", (event) => {
       if (event.button !== 0)
         return;
@@ -663,6 +675,9 @@ function SkillsManagerPanel(props) {
     _$insertNode(_el$31, _$createTextNode(`\u21BB`));
     _$insertNode(_el$33, _el$34);
     _$setProp(_el$33, "flexShrink", 0);
+
+
+    _$setProp(_el$33, "height", 1);
     _$setProp(_el$33, "onMouseUp", (event) => {
       if (event.button !== 0)
         return;
@@ -709,6 +724,9 @@ function SkillsManagerPanel(props) {
             _$insert(_el$97, () => `~${preset.tokens} tok`);
             _$insertNode(_el$98, _el$99);
             _$setProp(_el$98, "flexShrink", 0);
+
+
+            _$setProp(_el$98, "height", 1);
             _$setProp(_el$98, "onMouseUp", (event) => {
               if (event.button !== 0)
                 return;
@@ -818,6 +836,9 @@ function SkillsManagerPanel(props) {
     _$insert(_el$44, () => `~${allSkillTokens()} tok`);
     _$insertNode(_el$45, _el$46);
     _$setProp(_el$45, "flexShrink", 0);
+
+
+    _$setProp(_el$45, "height", 1);
     _$setProp(_el$45, "onMouseUp", (event) => {
       if (event.button !== 0)
         return;
@@ -904,6 +925,9 @@ function SkillsManagerPanel(props) {
                 });
                 _$insertNode(_el$107, _el$108);
                 _$setProp(_el$107, "flexShrink", 0);
+
+
+                _$setProp(_el$107, "height", 1);
                 _$setProp(_el$107, "onMouseUp", (event) => {
                   if (event.button !== 0)
                     return;
@@ -913,6 +937,9 @@ function SkillsManagerPanel(props) {
                 _$insert(_el$108, () => isOpen(set.key) ? "\u25BC" : "\u25B6");
                 _$insertNode(_el$109, _el$110);
                 _$setProp(_el$109, "flexShrink", 0);
+
+
+                _$setProp(_el$109, "height", 1);
                 _$setProp(_el$109, "onMouseUp", (event) => {
                   if (event.button !== 0)
                     return;
@@ -923,10 +950,9 @@ function SkillsManagerPanel(props) {
                 _$insertNode(_el$111, _el$112);
                 _$setProp(_el$111, "flexGrow", 1);
                 _$setProp(_el$111, "minWidth", 0);
-                _$setProp(_el$111, "height", 1);
+                _$setProp(_el$111, "height", 2);
                 _$setProp(_el$111, "flexShrink", 1);
-                _$setProp(_el$111, "wrapMode", "none");
-                _$setProp(_el$111, "truncate", true);
+                _$setProp(_el$111, "wrapMode", "char");
                 _$insert(_el$112, () => set.name);
                 _$setProp(_el$113, "flexShrink", 0);
                 _$insert(_el$113, () => `(${set.enabledCount}/${set.total})`);
@@ -934,6 +960,9 @@ function SkillsManagerPanel(props) {
                 _$insert(_el$114, () => `~${set.skills.reduce((s, sk) => s + skillTokens(sk), 0)} tok`);
                 _$insertNode(_el$115, _el$116);
                 _$setProp(_el$115, "flexShrink", 0);
+
+
+                _$setProp(_el$115, "height", 1);
                 _$setProp(_el$115, "onMouseUp", (event) => {
                   if (event.button !== 0)
                     return;
@@ -999,6 +1028,9 @@ function SkillsManagerPanel(props) {
               });
               _$insertNode(_el$50, _el$51);
               _$setProp(_el$50, "flexShrink", 0);
+
+
+              _$setProp(_el$50, "height", 1);
               _$setProp(_el$50, "onMouseUp", (event) => {
                 if (event.button !== 0)
                   return;
@@ -1008,6 +1040,9 @@ function SkillsManagerPanel(props) {
               _$insert(_el$51, () => isOpen("unassigned") ? "\u25BC" : "\u25B6");
               _$insertNode(_el$52, _el$53);
               _$setProp(_el$52, "flexShrink", 0);
+
+
+              _$setProp(_el$52, "height", 1);
               _$setProp(_el$52, "onMouseUp", (event) => {
                 if (event.button !== 0)
                   return;
@@ -1093,6 +1128,9 @@ function SkillsManagerPanel(props) {
     _$insert(_el$65, () => `~${allToolTokens()} tok`);
     _$insertNode(_el$66, _el$67);
     _$setProp(_el$66, "flexShrink", 0);
+
+
+    _$setProp(_el$66, "height", 1);
     _$setProp(_el$66, "onMouseUp", (event) => {
       if (event.button !== 0)
         return;
@@ -1137,6 +1175,9 @@ function SkillsManagerPanel(props) {
             });
             _$insertNode(_el$120, _el$121);
             _$setProp(_el$120, "flexShrink", 0);
+
+
+            _$setProp(_el$120, "height", 1);
             _$setProp(_el$120, "onMouseUp", (event) => {
               if (event.button !== 0)
                 return;
@@ -1164,6 +1205,9 @@ function SkillsManagerPanel(props) {
             _$insert(_el$126, () => `~${group.tools.reduce((s, t) => s + t.tokens, 0)} tok`);
             _$insertNode(_el$127, _el$128);
             _$setProp(_el$127, "flexShrink", 0);
+
+
+            _$setProp(_el$127, "height", 1);
             _$setProp(_el$127, "onMouseUp", (event) => {
               if (event.button !== 0)
                 return;
@@ -1232,6 +1276,9 @@ function SkillsManagerPanel(props) {
                     _$insert(_el$136, () => `~${tool.tokens} tok`);
                     _$insertNode(_el$137, _el$138);
                     _$setProp(_el$137, "flexShrink", 0);
+
+
+                    _$setProp(_el$137, "height", 1);
                     _$setProp(_el$137, "onMouseUp", (event) => {
                       if (event.button !== 0)
                         return;
@@ -1321,6 +1368,9 @@ function SkillsManagerPanel(props) {
     _$insert(_el$77, () => `~${allPluginTokens()} tok`);
     _$insertNode(_el$78, _el$79);
     _$setProp(_el$78, "flexShrink", 0);
+
+
+    _$setProp(_el$78, "height", 1);
     _$setProp(_el$78, "onMouseUp", (event) => {
       if (event.button !== 0)
         return;
@@ -1383,6 +1433,9 @@ function SkillsManagerPanel(props) {
                   var _el$144 = _$createElement("box"), _el$145 = _$createElement("text");
                   _$insertNode(_el$144, _el$145);
                   _$setProp(_el$144, "flexShrink", 0);
+
+
+                  _$setProp(_el$144, "height", 1);
                   _$setProp(_el$144, "onMouseUp", (event) => {
                     if (event.button !== 0)
                       return;
@@ -1458,6 +1511,9 @@ function SkillsManagerPanel(props) {
                   var _el$154 = _$createElement("box"), _el$155 = _$createElement("text");
                   _$insertNode(_el$154, _el$155);
                   _$setProp(_el$154, "flexShrink", 0);
+
+
+                  _$setProp(_el$154, "height", 1);
                   _$setProp(_el$154, "onMouseUp", (event) => {
                     if (event.button !== 0)
                       return;
@@ -1475,6 +1531,9 @@ function SkillsManagerPanel(props) {
                   var _el$157 = _$createElement("box"), _el$158 = _$createElement("text");
                   _$insertNode(_el$157, _el$158);
                   _$setProp(_el$157, "flexShrink", 0);
+
+
+                  _$setProp(_el$157, "height", 1);
                   _$setProp(_el$157, "onMouseUp", (event) => {
                     if (event.button !== 0)
                       return;
@@ -1531,6 +1590,9 @@ function SkillsManagerPanel(props) {
                       _$insert(_el$165, () => `~${tool.tokens} tok`);
                       _$insertNode(_el$166, _el$167);
                       _$setProp(_el$166, "flexShrink", 0);
+
+
+                      _$setProp(_el$166, "height", 1);
                       _$setProp(_el$166, "onMouseUp", (event) => {
                         if (event.button !== 0)
                           return;
@@ -1613,6 +1675,9 @@ function SkillsManagerPanel(props) {
     _$insert(_el$89, () => `~${allMcpTokens()} tok`);
     _$insertNode(_el$90, _el$91);
     _$setProp(_el$90, "flexShrink", 0);
+
+
+    _$setProp(_el$90, "height", 1);
     _$setProp(_el$90, "onMouseUp", (event) => {
       if (event.button !== 0)
         return;
@@ -1657,6 +1722,9 @@ function SkillsManagerPanel(props) {
             });
             _$insertNode(_el$171, _el$172);
             _$setProp(_el$171, "flexShrink", 0);
+
+
+            _$setProp(_el$171, "height", 1);
             _$setProp(_el$171, "onMouseUp", (event) => {
               if (event.button !== 0)
                 return;
@@ -1684,6 +1752,9 @@ function SkillsManagerPanel(props) {
             _$insert(_el$177, () => `~${group.servers.reduce((s, sv) => s + Math.max(1, Math.round(sv.name.length / 4)) + sv.tools.reduce((s2, t) => s2 + t.tokens, 0), 0)} tok`);
             _$insertNode(_el$178, _el$179);
             _$setProp(_el$178, "flexShrink", 0);
+
+
+            _$setProp(_el$178, "height", 1);
             _$setProp(_el$178, "onMouseUp", (event) => {
               if (event.button !== 0)
                 return;
@@ -1761,6 +1832,9 @@ function SkillsManagerPanel(props) {
                       });
                       _$insertNode(_el$183, _el$184);
                       _$setProp(_el$183, "flexShrink", 0);
+
+
+                      _$setProp(_el$183, "height", 1);
                       _$setProp(_el$183, "onMouseUp", (event) => {
                         if (event.button !== 0)
                           return;
@@ -1801,6 +1875,9 @@ function SkillsManagerPanel(props) {
                       _$insert(_el$190, () => `~${Math.max(1, Math.round(server.name.length / 4)) + server.tools.reduce((s, t) => s + t.tokens, 0)} tok`);
                       _$insertNode(_el$191, _el$192);
                       _$setProp(_el$191, "flexShrink", 0);
+
+
+                      _$setProp(_el$191, "height", 1);
                       _$setProp(_el$191, "onMouseUp", (event) => {
                         if (event.button !== 0)
                           return;
@@ -2203,7 +2280,7 @@ function SetSelectionDialog(props) {
       bind: "return",
       run: apply
     }, {
-      bind: "a",
+      bind: "ctrl+a",
       run: () => setSelected(new Set(props.skills.map((skill) => skill.id)))
     }, {
       bind: "n",
@@ -2315,7 +2392,7 @@ function SetSelectionDialog(props) {
     _$insertNode2(_el$19, _el$20);
     _$setProp2(_el$19, "paddingX", 4);
     _$setProp2(_el$19, "flexShrink", 0);
-    _$insertNode2(_el$20, _$createTextNode2(`space \u043E\u0442\u043C\u0435\u0442\u0438\u0442\u044C \xB7 enter \u043F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C \xB7 a \u0432\u0441\u0435 \xB7 n \u0441\u043D\u044F\u0442\u044C \xB7 esc \u043E\u0442\u043C\u0435\u043D\u0430`));
+    _$insertNode2(_el$20, _$createTextNode2(`space \u043E\u0442\u043C\u0435\u0442\u0438\u0442\u044C \xB7 enter \u043F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C \xB7 ctrl+a \u0432\u0441\u0435 \xB7 n \u0441\u043D\u044F\u0442\u044C \xB7 esc \u043E\u0442\u043C\u0435\u043D\u0430`));
     _$setProp2(_el$20, "width", "100%");
     _$setProp2(_el$20, "height", 1);
     _$setProp2(_el$20, "wrapMode", "none");
@@ -4735,7 +4812,9 @@ async function writeActivePreset(_projectRoot, name) {
 import { readFileSync as readFileSync2, writeFileSync as writeFileSync2 } from "fs";
 var CONFIG_CANDIDATES = [
   "C:/Users/admin/.config/opencode/opencode.jsonc",
-  "D:/opencode/config/opencode/opencode.jsonc"
+  "C:/Users/admin/.config/opencode/opencode.json",
+  "D:/opencode/config/opencode/opencode.jsonc",
+  "D:/opencode/config/opencode/opencode.json"
 ];
 function escapeRegExp(text) {
   return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -4768,14 +4847,20 @@ function setMcpServerEnabled(path, server, enabled) {
   if (depth !== 0)
     return false;
   const block = text.slice(start, end);
-  const enabledRe = /("enabled"\s*:\s*)(true|false)/;
+  const disabled = enabled ? "false" : "true";
+  const disabledRe = /("disabled"\s*:\s*)(true|false)/;
   let nextBlock;
-  if (enabledRe.test(block)) {
-    nextBlock = block.replace(enabledRe, `$1${enabled}`);
+  if (disabledRe.test(block)) {
+    nextBlock = block.replace(disabledRe, `$1${disabled}`);
   } else {
     const indentMatch = block.match(/^([ \t]*)/m);
     const indent = indentMatch ? indentMatch[1] : "      ";
-    nextBlock = block.replace(/([\r\n])([ \t]*)\}$/, `$1$2${indent}"enabled": ${enabled}$1$2}`);
+    const cm = /([\r\n])([ \t]*)\}$/.exec(block);
+    if (!cm)
+      return false;
+    const before = block.slice(0, cm.index).replace(/[\s]+$/, "");
+    const comma = before.endsWith(",") ? "" : ",";
+    nextBlock = `${before}${comma}${cm[1]}${indent}"disabled": ${disabled}${cm[1]}${cm[2]}}`;
   }
   if (nextBlock === block)
     return false;
@@ -4789,6 +4874,39 @@ function setMcpServerEnabledAll(server, enabled) {
       changed += 1;
   }
   return changed;
+}
+
+function mcpServerDisabledInConfig(server) {
+  const open = new RegExp('("' + escapeRegExp(server) + '"\\s*:\\s*\\{)');
+  for (const path of CONFIG_CANDIDATES) {
+    let text;
+    try {
+      text = readFileSync2(path, "utf8");
+    } catch {
+      continue;
+    }
+    const m = open.exec(text);
+    if (!m)
+      continue;
+    const start = m.index + m[0].length;
+    let depth = 1;
+    let end = start;
+    for (;end < text.length; end += 1) {
+      const ch = text[end];
+      if (ch === "{")
+        depth += 1;
+      else if (ch === "}") {
+        depth -= 1;
+        if (depth === 0)
+          break;
+      }
+    }
+    if (depth !== 0)
+      continue;
+    if (/"disabled"\s*:\s*true/.test(text.slice(start, end)))
+      return true;
+  }
+  return false;
 }
 
 // src/item-groups.ts
@@ -6827,12 +6945,13 @@ var tui_default = definePlugin({
               enabled: !disabled.has(tool.name),
               users: currentToolUsers.get(tool.name) ?? 0
             })).sort((a, b) => b.tokens - a.tokens || a.name.localeCompare(b.name));
+            const configDisabled = custom[label]?.enabled === false || mcpServerDisabledInConfig(server.name);
             return {
               name: server.name,
-              status: server.status.status,
-              loading: mcpIsLoading(server.name),
-              stalled: mcpStalled(server.name),
-              tools: serverTools,
+              status: configDisabled ? "disabled" : server.status.status,
+              loading: configDisabled ? false : mcpIsLoading(server.name),
+              stalled: configDisabled ? false : mcpStalled(server.name),
+              tools: configDisabled ? [] : serverTools,
               open: collapsedMap[`mcp:${label}`] !== false && collapsedMap[`mcp-server:${server.name}`] !== false
             };
           })
@@ -7022,13 +7141,13 @@ var tui_default = definePlugin({
       } catch {}
     };
     const togglePersistentServer = (server) => {
-      const next = server.status !== "disabled";
+      const next = server.status === "disabled";
       const changed = setMcpServerEnabledAll(server.name, next);
       bumpTree();
       spawnReload();
       ctx.ui.toast.show({
         title: "MCP",
-        message: changed > 0 ? `\xAB${server.name}\xBB ${next ? "\u0432\u044B\u043A\u043B\u044E\u0447\u0435\u043D \u043D\u0430\u0432\u0441\u0435\u0433\u0434\u0430" : "\u0432\u043A\u043B\u044E\u0447\u0451\u043D \u043D\u0430\u0432\u0441\u0435\u0433\u0434\u0430"} \u2014 \u043F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0443\u0441\u043A\u0430` : "\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0438\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u043A\u043E\u043D\u0444\u0438\u0433",
+        message: changed > 0 ? `\xAB${server.name}\xBB ${next ? "\u0432\u043A\u043B\u044E\u0447\u0451\u043D \u043D\u0430\u0432\u0441\u0435\u0433\u0434\u0430" : "\u0432\u044B\u043A\u043B\u044E\u0447\u0435\u043D \u043D\u0430\u0432\u0441\u0435\u0433\u0434\u0430"} \u2014 \u043F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0443\u0441\u043A\u0430` : "\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0438\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u043A\u043E\u043D\u0444\u0438\u0433",
         duration: 6000
       });
     };
@@ -7145,7 +7264,7 @@ var tui_default = definePlugin({
         reportError(`\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u043D\u0430\u0431\u043E\u0440 \xAB${name}\xBB: ${errorMessage(error)}`);
       }
     };
-    const openCreateSet = async (preselect = []) => {
+    const openCreateSet = async (preselect = [], createEmpty = false) => {
       if (disposed)
         return;
       const location = currentLocation();
@@ -7155,7 +7274,7 @@ var tui_default = definePlugin({
       try {
         name = await ctx.ui.dialog.prompt({
           title: "\u041D\u043E\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440",
-          description: "\u0417\u0430\u0442\u0435\u043C \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u043D\u0430\u0432\u044B\u043A\u0438: Space \u2014 \u043E\u0442\u043C\u0435\u0442\u0438\u0442\u044C, Enter \u2014 \u043F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C.",
+          description: "\u0417\u0430\u0442\u0435\u043C \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u043D\u0430\u0432\u044B\u043A\u0438: Space \u2014 \u043E\u0442\u043C\u0435\u0442\u0438\u0442\u044C, Enter \u2014 \u043F\u0440\u0438\u043C\u0435\u043D\u0438\u0442\u044C. \u041C\u043E\u0436\u043D\u043E \u0431\u0435\u0437 \u0432\u044B\u0431\u043E\u0440\u0430 \u2014 \u0441\u043E\u0437\u0434\u0430\u0441\u0442\u0441\u044F \u043F\u0443\u0441\u0442\u043E\u0439 \u043D\u0430\u0431\u043E\u0440.",
           placeholder: "\u0418\u043C\u044F \u043D\u0430\u0431\u043E\u0440\u0430"
         });
       } catch {
@@ -7170,6 +7289,10 @@ var tui_default = definePlugin({
           title: "\u041D\u0430\u0431\u043E\u0440\u044B",
           message: `\u041D\u0430\u0431\u043E\u0440 \xAB${trimmed}\xBB \u0443\u0436\u0435 \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u0443\u0435\u0442`
         });
+        return;
+      }
+      if (createEmpty) {
+        void createSet(trimmed, []);
         return;
       }
       const skills = buildTree(location, registeredView(location, new Set), {}).allSkills;
@@ -7398,6 +7521,9 @@ var tui_default = definePlugin({
           }, {
             label: "\u041D\u043E\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440\u2026",
             value: "create"
+          }, {
+            label: "\u0421\u043E\u0437\u0434\u0430\u0442\u044C \u043F\u0443\u0441\u0442\u043E\u0439 \u043D\u0430\u0431\u043E\u0440\u2026",
+            value: "create-empty"
           }];
         },
         onSelect: (value) => {
@@ -7410,6 +7536,8 @@ var tui_default = definePlugin({
             setTimeout(() => void deleteSet(set), 0);
           else if (value === "create")
             setTimeout(() => void openCreateSet(), 0);
+          else if (value === "create-empty")
+            setTimeout(() => void openCreateSet([], true), 0);
         },
         onClose: () => ctx.ui.dialog.clear()
       }));
@@ -7611,7 +7739,7 @@ var tui_default = definePlugin({
               onAssignSkill: (skill) => void assignSkill(skill),
               onToggleTool: (tool) => void toggleTool(tool),
               onTogglePlugin: (plugin) => void togglePlugin(plugin),
-              onToggleServer: (server) => void toggleServer(server),
+              onToggleServer: (server) => void togglePersistentServer(server),
               onMcpGroupCreate: () => void createMcpGroup(),
               onMcpGroupToggle: (group) => void toggleMcpGroup(group),
               onMcpGroupMenu: openMcpGroupMenu,
