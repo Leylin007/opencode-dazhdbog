@@ -4646,7 +4646,7 @@ function groupServers(servers, classes, defaultClass = DEFAULT_CLASS) {
 
 // src/sets.ts
 import { join as join4 } from "path";
-var dataDirectory = (projectRoot) => join4(projectRoot, ".opencode", ".skills-tui");
+var dataDirectory = () => join4(configDirectory(), ".skills-tui");
 var setsPath = (projectRoot) => join4(dataDirectory(projectRoot), "sets.json");
 var setStatePath = (projectRoot) => join4(dataDirectory(projectRoot), "set-state.json");
 function readJson(path, errors) {
